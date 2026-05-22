@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hunger
 
 Hunger is a full-stack food delivery web app built with React, Express, MongoDB, JWT auth, Socket.io, and Leaflet.
@@ -38,3 +39,6 @@ Seed data is enabled by default when MongoDB is connected.
 - Super admin: `super@hunger.dev` / `password123`
 
 Phone OTP login uses the fixed development OTP `123456`.
+=======
+# Hunger_project
+>>>>>>> 0279089865bc553376fbf65831531117cfe82776
